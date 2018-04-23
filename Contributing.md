@@ -1,0 +1,15 @@
+Basic instructions can be found in the [readme](https://github.com/LucaFranceschini/wrapper-roo/blob/master/README.md).
+
+`npm test` runs the linter, the testing framework and gives coverage report.
+These steps can also be done with the following commands, assuming standard, mocha and nyc are globally installed:
+
+    standard
+    mocha
+    nyc mocha
+
+The following tools are used in this project:
+* [Travis](https://travis-ci.org/) (continuous integration);
+* [Mocha](https://mochajs.org/) (testing framework) + [Chai](http://chaijs.com/) (assertions) + [Sinon.js](http://sinonjs.org/) (test utilities);
+* [Istanbul](https://istanbul.js.org/) + [Coveralls](https://coveralls.io/), for coverage;
+* [JavaScript Standard Style](https://standardjs.com/) (linter);
+* [Greenkeeper](https://greenkeeper.io/) (npm dependency manager)
