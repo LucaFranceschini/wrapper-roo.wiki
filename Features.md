@@ -14,9 +14,7 @@ yep
 Thrown: 42
 ```
 However, if a hook itself throws its error will be thrown, thus losing the one thrown by the wrapped function, if any.
-If a hook throws before calling the wrapped function, the latter will not be called.
-
-Long story short: do not throw inside hooks.
+If a hook throws before calling the wrapped function, the latter will _not_ be called.
 
 ### `this` Works
 ```js
@@ -78,23 +76,23 @@ The wrapper also works with arrows, classes, generators, and `async`/`await`.
 Basically, if it is a function then it will be correctly wrapped.
 
 ### Custom Hooks
-A *hook* is a higher-order function which takes a function `f` to be executed as an argument and does something before and after running `f`.
+A custom hook is a higher-order function which takes the function `f` to be executed as an argument, and does something with it.
 
-It is desirable for the hook to return the result of the wrapped function in order not to lose it. Also, exceptions should be taken into account.
+It may be desirable for the hook to return the result of the wrapped function in order not to lose it. Also, exceptions should be taken into account.
 
 ```js
 const wrap = require('wrapper-roo')
 
-function gimme42 () { return 42 }
+function sayHi () { console.log('hi') }
 
-const wrapped = wrap(gimme42).withCustomHook(f => {
-  const result = f()
-  console.log('Result was ' + result)
-  return result
+const doubled = wrap(sayHi).withCustomHook(f => {
+  f()
+  f()
 })
 
 wrapped()
 ```
 ```
-Result was 42
+hi
+hi
 ```
