@@ -1,1 +1,1 @@
-Welcome to the wrapper-roo wiki!
+![Mascot](https://github.com/LucaFranceschini/wrapper-roo/blob/master/ripper-roo.png)
