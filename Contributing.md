@@ -10,6 +10,6 @@ These steps can also be done with the following commands, assuming standard, moc
 The following tools are used in this project:
 * [Travis](https://travis-ci.org/) (continuous integration);
 * [Mocha](https://mochajs.org/) (testing framework) + [Chai](http://chaijs.com/) (assertions) + [Sinon.js](http://sinonjs.org/) (test utilities);
-* [Istanbul](https://istanbul.js.org/) + [Coveralls](https://coveralls.io/), for coverage;
+* [Istanbul](https://istanbul.js.org/) (coverage) + [Coveralls](https://coveralls.io/) (reporting);
 * [JavaScript Standard Style](https://standardjs.com/) (linter);
 * [Greenkeeper](https://greenkeeper.io/) (npm dependency manager)
