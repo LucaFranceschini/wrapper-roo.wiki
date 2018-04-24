@@ -1,4 +1,3 @@
-### Custom Hooks
 A custom hook is a higher-order function which takes the function `f` to be executed as an argument, and does something with it.
 
 It may be desirable for the hook to return the result of the wrapped function in order not to lose it. Also, exceptions should be taken into account.
