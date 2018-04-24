@@ -1,1 +1,0 @@
-> _You are crazier than me! Have a key. Good luck, you'll need it!_
