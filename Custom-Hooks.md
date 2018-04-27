@@ -9,7 +9,7 @@ function sayHi () { console.log('hi') }
 
 const doubled = wrap(sayHi).withCustomHook(f => {
   f()
-  f()
+  return f()
 })
 
 wrapped()
