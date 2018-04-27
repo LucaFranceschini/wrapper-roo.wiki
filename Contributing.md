@@ -1,3 +1,4 @@
+# Instructions
 Basic instructions can be found in the [readme](https://github.com/LucaFranceschini/wrapper-roo/blob/master/README.md).
 
 `npm test` runs the linter, the testing framework and gives coverage report.
@@ -7,6 +8,10 @@ These steps can also be done with the following commands, assuming standard, moc
     mocha
     nyc mocha
 
+# Tests
+`test/setup.js` contains test utilities and libraries and should be included in each test suite.
+
+# Tools
 The following tools are used in this project:
 * [Travis](https://travis-ci.org/) (continuous integration);
 * [Mocha](https://mochajs.org/) (testing framework) + [Chai](http://chaijs.com/) (assertions) + [Sinon.js](http://sinonjs.org/) (test utilities);
