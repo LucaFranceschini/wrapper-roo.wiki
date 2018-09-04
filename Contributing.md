@@ -2,11 +2,7 @@
 Basic instructions can be found in the [readme](https://github.com/LucaFranceschini/wrapper-roo/blob/master/README.md).
 
 `npm test` runs the linter, the testing framework and gives coverage report.
-These steps can also be done with the following commands, assuming standard, mocha and nyc are globally installed:
-
-    standard
-    mocha
-    nyc mocha
+Single steps can be done with `npm run` followed by one of the scripts in [package.json](https://github.com/LucaFranceschini/wrapper-roo/blob/master/package.json).
 
 # Tests
 `test/setup.js` contains test utilities and libraries and should be included in each test suite.
