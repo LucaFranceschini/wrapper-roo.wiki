@@ -6,11 +6,3 @@ Single steps can be done with `npm run` followed by one of the scripts in [packa
 
 # Tests
 `test/setup.js` contains test utilities and libraries and should be included in each test suite.
-
-# Tools
-The following tools are used in this project:
-* [Travis](https://travis-ci.org/) (continuous integration);
-* [Mocha](https://mochajs.org/) (testing framework) + [Chai](http://chaijs.com/) (assertions) + [Sinon.js](http://sinonjs.org/) (test utilities);
-* [Istanbul](https://istanbul.js.org/) (coverage) + [Coveralls](https://coveralls.io/) (reporting);
-* [JavaScript Standard Style](https://standardjs.com/) (linter);
-* [Greenkeeper](https://greenkeeper.io/) (npm dependency manager).
